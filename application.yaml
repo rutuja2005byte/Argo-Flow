@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/rutuja2005byte/Argo-Flow
+    repoURL: https://github.com/rutuja2005byte/Argo-Flow.git
     targetRevision: main
     path: dev
   destination:
